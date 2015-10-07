@@ -1,9 +1,9 @@
-### Contributions
+# Contributions
 
-## Anthony Lee
+### Anthony Lee
 
-## Ian Adrian Wisata
+### Ian Adrian Wisata
 
-## Mick Sayboualay
+### Mick Sayboualay
 
-# Callum Neideck
+### Callum Neideck
