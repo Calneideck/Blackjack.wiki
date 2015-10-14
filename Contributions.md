@@ -12,5 +12,6 @@
 
 ### Callum Neideck
 * Created the GitHub repository
-* Created Unit Tests
-** Test
+* Created TestDealCard
+* Created TestHandTotal
+* Created TestAce
