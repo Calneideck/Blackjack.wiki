@@ -3,6 +3,8 @@
 ### Hoan Le
 * Created a Trello board for the project
 * Add every to trello
+* Created the background image
+* Created the Simple Guide for Blackjack
 
 ### Ian Adrian Wisata
 * 
