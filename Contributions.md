@@ -16,4 +16,8 @@
 * Created the GitHub repository
 * Created TestDealCard
 * Created TestHandTotal
-* Created TestAce
+* Created TestCardTotal
+* Created TestCardTotalWithHighAce
+* Created TestCardTotalWithLowAce
+* Created TestDealer15
+* Created TestDealer16
