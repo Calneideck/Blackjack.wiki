@@ -21,3 +21,7 @@
 * Created TestCardTotalWithLowAce
 * Created TestDealer15
 * Created TestDealer16
+* Created TestWin
+* Created TestDraw
+* Created TestLose
+* Created TestBust
