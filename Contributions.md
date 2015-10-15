@@ -12,6 +12,9 @@
 
 ### Mick Sayboualay - Team Member
 * Created the wiki page for GitHub
+* Created a toggle for blackjack
+* Created Dealer 
+* Filled in required data into Hand
 
 ### Callum Neideck - Product Owner
 * Created the GitHub repository
