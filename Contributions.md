@@ -1,18 +1,18 @@
 # Contributions
 
-### Hoan Le
+### Hoan Le - Team Member
 * Created a Trello board for the project
 * Add everyone to trello
 * Created the background image
 * Created the Simple Guide for Blackjack
 
-### Ian Adrian Wisata
+### Ian Adrian Wisata - Team Member
 * 
 
-### Mick Sayboualay
+### Mick Sayboualay - Team Member
 * Created the wiki page for GitHub
 
-### Callum Neideck
+### Callum Neideck - Product Owner
 * Created the GitHub repository
 * Created TestDealCard
 * Created TestHandTotal
