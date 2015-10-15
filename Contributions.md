@@ -5,6 +5,7 @@
 * Add everyone to trello
 * Created the background image
 * Created the Simple Guide for Blackjack
+* Created, the loop to check the ace weather to be a 11 or 1
 
 ### Ian Adrian Wisata - Team Member
 * 
