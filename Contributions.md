@@ -8,7 +8,15 @@
 * Created, the loop to check the ace weather to be a 11 or 1
 
 ### Ian Adrian Wisata - Team Member
-* 
+* Created Deck Class
+* Created Card Class
+* Created BlackJackGame Class
+* Implemented Shuffle Method in Deck
+* Implemented Card Properties (Rank and Suit) in Card
+* Implemented ConvertToString Method in Card
+* Implemented BlackJack Logic in BlackJackGame (Condition :e.g.: Win,Lose,Draw)
+* Implemented DrawCard method in Deck
+* Fixed Bug in NUnit after updating the logic in BlackJackGame
 
 ### Mick Sayboualay - Team Member
 * Created the wiki page for GitHub
