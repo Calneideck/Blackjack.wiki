@@ -5,3 +5,6 @@
 - Deck.cs
 - Hand.cs 
 - BlackJackGame.cs 
+
+## Unit Testing 
+- TestCard.cs
