@@ -2,10 +2,10 @@
 
 ### Hoan Le - Team Member
 * Created a Trello board for the project
-* Add everyone to trello
-* Created the background image
+* Added everyone to Trello
+* Added the background image
 * Created the Simple Guide for Blackjack
-* Created, the loop to check the ace weather to be a 11 or 1
+* Created the loop to check whether an ace is an 11 or 1
 
 ### Ian Adrian Wisata - Team Member
 * Created Deck Class
@@ -27,6 +27,7 @@
 
 ### Callum Neideck - Product Owner
 * Created the GitHub repository
+* Created User Requirements
 * Created TestDealCard
 * Created TestHandTotal
 * Created TestCardTotal
@@ -39,3 +40,4 @@
 * Created TestLose
 * Created TestBust
 * Created Test5Cards21
+* Conducted Acceptance Test 1 at conclusion of Sprint 1
