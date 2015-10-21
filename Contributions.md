@@ -40,4 +40,10 @@
 * Created TestLose
 * Created TestBust
 * Created Test5Cards21
+* Created TestStartingMoneyAndInitialBet
+* Created TestBetUp
+* Created TestBetDown
+* Created TestBetLowerLimit
+* Created TestBetWin
+* Created TestWin21
 * Conducted Acceptance Test 1 at conclusion of Sprint 1
