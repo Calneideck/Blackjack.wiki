@@ -23,6 +23,7 @@
 * Created a toggle for blackjack
 * Created Dealer and filled in the required methods
 * Created hand and filled in the required methods
+* Implemented DrawCard in Hand
 
 ### Callum Neideck - Product Owner
 * Created the GitHub repository
