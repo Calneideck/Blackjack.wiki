@@ -6,6 +6,9 @@
 * Added the background image
 * Created the Simple Guide for Blackjack
 * Created the loop to check whether an ace is an 11 or 1
+* Added a background image onto BlackJack
+* Added Sound Effect CardSlide
+* Added Sound Effect Cardshuffle
 
 ### Ian Adrian Wisata - Team Member
 * Created Deck Class
