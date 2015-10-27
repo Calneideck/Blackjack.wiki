@@ -9,6 +9,7 @@
 * Added a background image onto BlackJack
 * Added Sound Effect CardSlide
 * Added Sound Effect Cardshuffle
+* Added Music Background onto Blackjack
 
 ### Ian Adrian Wisata - Team Member
 * Created Deck Class
