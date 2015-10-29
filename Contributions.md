@@ -14,6 +14,7 @@
 ### Ian Adrian Wisata - Team Member
 * Created Deck Class
 * Created Card Class
+* Created Player Class 
 * Created BlackJackGame Class
 * Implemented Shuffle Method in Deck
 * Implemented Card Properties (Rank and Suit) in Card
@@ -21,7 +22,7 @@
 * Implemented BlackJack Logic in BlackJackGame (Condition :e.g.: Win,Lose,Draw)
 * Implemented DrawCard method in Deck
 * Fixed Bug in NUnit after updating the logic in BlackJackGame
-
+* Implemented Winning Condition and Fixing Code Indentation
 ### Mick Sayboualay - Team Member
 * Created the wiki page for GitHub
 * Created a toggle for blackjack
