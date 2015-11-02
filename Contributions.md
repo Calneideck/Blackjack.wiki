@@ -22,13 +22,19 @@
 * Implemented BlackJack Logic in BlackJackGame (Condition :e.g.: Win,Lose,Draw)
 * Implemented DrawCard method in Deck
 * Fixed Bug in NUnit after updating the logic in BlackJackGame
-* Implemented Winning Condition and Fixing Code Indentation
+* Implemented Winning Condition and Fixing Code Indentation  
+
 ### Mick Sayboualay - Team Member
 * Created the wiki page for GitHub
 * Created a toggle for blackjack
 * Created Dealer and filled in the required methods
 * Created hand and filled in the required methods
 * Implemented DrawCard in Hand
+* Created DoubleDown Feature
+* Added cards to the image file
+* Rank and value assigned to card
+* Cards drawn to Screen
+
 
 ### Callum Neideck - Product Owner
 * Created the GitHub repository
