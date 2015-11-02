@@ -29,6 +29,9 @@
 * Created a toggle for blackjack
 * Created Dealer and filled in the required methods
 * Created hand and filled in the required methods
+* Fixed you can change bets in the middle of a round
+* Fixed the dealers others card do not show
+* Created Card Total
 * Implemented DrawCard in Hand
 * Created DoubleDown Feature
 * Added cards to the image file
